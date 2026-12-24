@@ -1,3 +1,3 @@
-from src.tools.tool import web_search ,scrape_url
-r = web_search.invoke("Latest news on AI")
-print(r)
+from src.pipelines.pipeline import research_pipleine 
+topic = "WHat is latest news about India"
+research_pipleine(topic)
